@@ -8,18 +8,31 @@ namespace BLL.Services
     public class InvoiceService : IInvoiceService
     {
         private readonly IInvoiceRepository _invoiceRepo;
+        private readonly IContactRepository _contactRepo; // Added this
 
-        public InvoiceService(IInvoiceRepository invoiceRepo)
+        // Inject both repositories here
+        public InvoiceService(IInvoiceRepository invoiceRepo, IContactRepository contactRepo)
         {
             _invoiceRepo = invoiceRepo;
+            _contactRepo = contactRepo;
         }
 
         public async Task<InvoiceResponseDto> CreateInvoiceAsync(InvoiceCreateDto dto)
         {
+
+            var contact = await _contactRepo.GetByNameAsync(dto.CustomerName);
+
+            // 2. Deny and throw exception if not found
+            if (contact == null)
+            {
+                throw new Exception($"There is no user by the name '{dto.CustomerName}'. Please create the contact first.");
+            }
+
+
             // 1. Map DTO to Entity
             var invoice = new Invoice
             {
-                ContactId = dto.ContactId,
+                ContactId = contact.ContactId,
                 Direction = dto.Direction,
                 IssueDate = DateTime.UtcNow,
                 Status = "Unpaid",
@@ -131,6 +144,46 @@ namespace BLL.Services
             }).ToList();
         }
 
+
+        public async Task<FilteredInvoicesResponseDto> GetFilteredInvoicesByContactAsync(int contactId, int direction, bool isPaid)
+        {
+            // 1. Fetch invoices from Repo
+            var invoices = await _invoiceRepo.GetByContactIdAsync(contactId);
+
+            // 2. Filter by Direction
+            var query = invoices.Where(i => i.Direction == direction);
+
+            // 3. Filter by Status
+            if (isPaid)
+            {
+                query = query.Where(i => i.Status == "Paid");
+            }
+            else
+            {
+                query = query.Where(i => i.Status == "Unpaid" || i.Status == "Partial");
+            }
+
+            var filteredList = query.ToList();
+
+            // 4. Calculate the sum of the filtered invoices
+            decimal totalSum = filteredList.Sum(i => i.TotalAmount);
+
+            // 5. Map to the new wrapper DTO
+            return new FilteredInvoicesResponseDto
+            {
+                TotalSum = totalSum,
+                Invoices = filteredList.Select(i => new InvoiceResponseDto
+                {
+                    InvoiceId = i.InvoiceId,
+                    ContactName = i.Contact?.FullName ?? "Unknown",
+                    Direction = i.Direction,
+                    IssueDate = i.IssueDate,
+                    TotalAmount = i.TotalAmount,
+                    AmountPaid = i.Payments.Sum(p => p.AmountPaid),
+                    Status = i.Status
+                }).ToList()
+            };
+        }
 
 
         public async Task<IEnumerable<PaymentResponseDto>> GetPaymentsByInvoiceIdAsync(int invoiceId)

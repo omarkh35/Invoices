@@ -3,20 +3,43 @@
   "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\Invoices\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C54A47D5-83DA-4D8B-B575-15ABAD701AFD}|..\\BLL\\BLL.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\bll\\services\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9C3A646-BB84-46D8-B050-665C51CCAEEE}|..\\DAL\\DAL.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\dal\\repositories\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4C1D03C9-FA48-4F49-AF0D-90C01C266C50}|Invoices.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\invoices\\controllers\\invoicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4C1D03C9-FA48-4F49-AF0D-90C01C266C50}|Invoices.csproj|solutionrelative:controllers\\invoicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C54A47D5-83DA-4D8B-B575-15ABAD701AFD}|..\\BLL\\BLL.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\bll\\services\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C54A47D5-83DA-4D8B-B575-15ABAD701AFD}|..\\BLL\\BLL.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\bll\\dtos\\invoicecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C54A47D5-83DA-4D8B-B575-15ABAD701AFD}|..\\BLL\\BLL.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\bll\\interfaces\\iinvoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C54A47D5-83DA-4D8B-B575-15ABAD701AFD}|..\\BLL\\BLL.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\bll\\dtos\\paymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E9C3A646-BB84-46D8-B050-665C51CCAEEE}|..\\DAL\\DAL.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\dal\\interfaces\\iinvoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E9C3A646-BB84-46D8-B050-665C51CCAEEE}|..\\DAL\\DAL.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\dal\\repositories\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C54A47D5-83DA-4D8B-B575-15ABAD701AFD}|..\\BLL\\BLL.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\bll\\services\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C1D03C9-FA48-4F49-AF0D-90C01C266C50}|Invoices.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\invoices\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C1D03C9-FA48-4F49-AF0D-90C01C266C50}|Invoices.csproj|solutionrelative:controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C54A47D5-83DA-4D8B-B575-15ABAD701AFD}|..\\BLL\\BLL.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\bll\\interfaces\\icontactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C54A47D5-83DA-4D8B-B575-15ABAD701AFD}|..\\BLL\\BLL.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\bll\\dtos\\dashboardstatsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9C3A646-BB84-46D8-B050-665C51CCAEEE}|..\\DAL\\DAL.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\dal\\repositories\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C1D03C9-FA48-4F49-AF0D-90C01C266C50}|Invoices.csproj|c:\\users\\user\\desktop\\hackathon\\backend\\invoices\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C1D03C9-FA48-4F49-AF0D-90C01C266C50}|Invoices.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,71 +49,162 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "IInvoiceService.cs",
               "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\Interfaces\\IInvoiceService.cs",
               "RelativeDocumentMoniker": "..\\BLL\\Interfaces\\IInvoiceService.cs",
               "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\Interfaces\\IInvoiceService.cs",
               "RelativeToolTip": "..\\BLL\\Interfaces\\IInvoiceService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-28T14:18:17.306Z",
+              "WhenOpened": "2026-04-30T11:36:48.358Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PaymentResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\DTOs\\PaymentResponseDto.cs",
-              "RelativeDocumentMoniker": "..\\BLL\\DTOs\\PaymentResponseDto.cs",
-              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\DTOs\\PaymentResponseDto.cs",
-              "RelativeToolTip": "..\\BLL\\DTOs\\PaymentResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "IContactService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\Interfaces\\IContactService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Interfaces\\IContactService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\Interfaces\\IContactService.cs",
+              "RelativeToolTip": "..\\BLL\\Interfaces\\IContactService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-28T14:17:42.698Z",
+              "WhenOpened": "2026-04-30T11:26:02.405Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "InvoiceRepository.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\DAL\\Repositories\\InvoiceRepository.cs",
-              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\InvoiceRepository.cs",
-              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\DAL\\Repositories\\InvoiceRepository.cs",
-              "RelativeToolTip": "..\\DAL\\Repositories\\InvoiceRepository.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAYwB8AAAAWAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "ContactService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\Services\\ContactService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\ContactService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\Services\\ContactService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\ContactService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwAsAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-28T14:08:04.244Z",
+              "WhenOpened": "2026-04-30T11:26:13.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardStatsDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\DTOs\\DashboardStatsDto.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\DTOs\\DashboardStatsDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\DTOs\\DashboardStatsDto.cs",
+              "RelativeToolTip": "..\\BLL\\DTOs\\DashboardStatsDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T11:24:12.597Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "InvoiceService.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\Services\\InvoiceService.cs",
-              "RelativeDocumentMoniker": "..\\BLL\\Services\\InvoiceService.cs",
-              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\Services\\InvoiceService.cs",
-              "RelativeToolTip": "..\\BLL\\Services\\InvoiceService.cs",
-              "ViewState": "AgIAAHsAAAAAAAAAAAAUwJYAAAAAAAAAAAAAAA==",
+              "Title": "InvoiceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\DAL\\Repositories\\InvoiceRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\InvoiceRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\DAL\\Repositories\\InvoiceRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\InvoiceRepository.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAADwv0MAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-28T13:54:26.932Z",
+              "WhenOpened": "2026-04-30T11:13:49.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IInvoiceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\DAL\\Interfaces\\IInvoiceRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Interfaces\\IInvoiceRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\DAL\\Interfaces\\IInvoiceRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Interfaces\\IInvoiceRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAswB4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T11:13:13.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ContactRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\DAL\\Repositories\\ContactRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\ContactRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\DAL\\Repositories\\ContactRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\ContactRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAywCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:55:28.994Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "InvoiceService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\Services\\InvoiceService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\InvoiceService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\Services\\InvoiceService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\InvoiceService.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAIwLoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:50:33.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InvoiceCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\DTOs\\InvoiceCreateDto.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\DTOs\\InvoiceCreateDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\BLL\\DTOs\\InvoiceCreateDto.cs",
+              "RelativeToolTip": "..\\BLL\\DTOs\\InvoiceCreateDto.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA/wB0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:49:59.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "InvoicesController.cs",
               "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\Invoices\\Controllers\\InvoicesController.cs",
               "RelativeDocumentMoniker": "Controllers\\InvoicesController.cs",
               "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\Invoices\\Controllers\\InvoicesController.cs",
               "RelativeToolTip": "Controllers\\InvoicesController.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAgwDcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwEYAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-28T13:40:55.503Z",
+              "WhenOpened": "2026-04-30T10:20:14.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\Invoices\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\Invoices\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:20:07.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ContactsController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\Invoices\\Controllers\\ContactsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ContactsController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Hackathon\\BackEnd\\Invoices\\Controllers\\ContactsController.cs",
+              "RelativeToolTip": "Controllers\\ContactsController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwC4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:18:29.966Z",
               "EditorCaption": ""
             }
           ]

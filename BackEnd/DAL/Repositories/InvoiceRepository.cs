@@ -64,6 +64,8 @@ namespace DAL.Repositories
         public async Task<IEnumerable<Invoice>> GetByContactIdAsync(int contactId)
         {
             return await _context.Invoices
+                .Include(i => i.Contact)
+                .Include(i => i.Payments)
                 .Where(i => i.ContactId == contactId)
                 .ToListAsync();
         }

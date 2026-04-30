@@ -62,17 +62,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/ContactDto"
+                "$ref": "#/components/schemas/UpdateContactDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/ContactDto"
+                "$ref": "#/components/schemas/UpdateContactDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/ContactDto"
+                "$ref": "#/components/schemas/UpdateContactDto"
               }
             }
           }
@@ -294,42 +294,54 @@
           }
         }
       }
+    },
+    "/api/Invoices/contact/{contactId}/filtered": {
+      "get": {
+        "tags": [
+          "Invoices"
+        ],
+        "parameters": [
+          {
+            "name": "contactId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "direction",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "isPaid",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
     }
   },
   "components": {
     "schemas": {
-      "ContactDto": {
-        "type": "object",
-        "properties": {
-          "contactId": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "fullName": {
-            "type": "string",
-            "nullable": true
-          },
-          "phoneNumber": {
-            "type": "string",
-            "nullable": true
-          },
-          "totalOwedToBusiness": {
-            "type": "number",
-            "format": "double"
-          },
-          "totalBusinessOwesThem": {
-            "type": "number",
-            "format": "double"
-          }
-        },
-        "additionalProperties": false
-      },
       "InvoiceCreateDto": {
         "type": "object",
         "properties": {
-          "contactId": {
-            "type": "integer",
-            "format": "int32"
+          "customerName": {
+            "type": "string",
+            "nullable": true
           },
           "direction": {
             "type": "integer",
@@ -381,6 +393,24 @@
           "paymentDate": {
             "type": "string",
             "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UpdateContactDto": {
+        "type": "object",
+        "properties": {
+          "contactId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "fullName": {
+            "type": "string",
+            "nullable": true
+          },
+          "phoneNumber": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false

@@ -5,7 +5,7 @@ namespace BLL.DTOs;
 
 public class InvoiceCreateDto
 {
-    public int ContactId { get; set; }
+    public string CustomerName { get; set; } = string.Empty;
     public int Direction { get; set; } // 0: Sale, 1: Purchase
     public List<InvoiceItemCreateDto> Items { get; set; } = new();
 }

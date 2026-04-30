@@ -10,5 +10,7 @@ public interface IContactRepository
     Task AddAsync(Contact contact);
     void Update(Contact contact);
     void Delete(Contact contact);
+    Task<Contact?> GetByNameAsync(string name);
+
     Task SaveChangesAsync();
 }

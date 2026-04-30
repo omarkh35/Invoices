@@ -10,6 +10,15 @@ public class ContactDto
     public decimal TotalBusinessOwesThem { get; set; }
 }
 
+public class UpdateContactDto
+{
+    public int ContactId { get; set; }
+    public string FullName { get; set; } = string.Empty;
+    public string? PhoneNumber { get; set; }
+   
+}
+
+
 public class DashboardStatsDto
 {
     public decimal TotalReceivable { get; set; } // What people owe me

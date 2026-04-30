@@ -40,7 +40,7 @@
     "Parameters": [
       {
         "Name": "dto",
-        "Type": "BLL.DTOs.ContactDto",
+        "Type": "BLL.DTOs.UpdateContactDto",
         "IsRequired": true
       }
     ],
@@ -164,6 +164,32 @@
         "Name": "id",
         "Type": "System.Int32",
         "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Invoices.Controllers.InvoicesController",
+    "Method": "GetFilteredInvoices",
+    "RelativePath": "api/Invoices/contact/{contactId}/filtered",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contactId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "direction",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "isPaid",
+        "Type": "System.Boolean",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": []

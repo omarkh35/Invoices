@@ -42,7 +42,7 @@ public class ContactsController : ControllerBase
 
     // 4. Update contact details
     [HttpPut]
-    public async Task<IActionResult> Update([FromBody] ContactDto dto)
+    public async Task<IActionResult> Update([FromBody] UpdateContactDto dto)
     {
         await _contactService.UpdateContactAsync(dto);
         return NoContent();

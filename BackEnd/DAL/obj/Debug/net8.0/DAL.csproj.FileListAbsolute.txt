@@ -26,3 +26,4 @@ C:\Users\USER\Desktop\Hackathon\BackEnd\DAL\bin\Debug\net8.0\DAL.dll
 C:\Users\USER\Desktop\Hackathon\BackEnd\DAL\bin\Debug\net8.0\DAL.pdb
 C:\Users\USER\Desktop\Hackathon\BackEnd\DAL\obj\Debug\net8.0\DAL.genruntimeconfig.cache
 C:\Users\USER\Desktop\Hackathon\BackEnd\DAL\obj\Debug\net8.0\ref\DAL.dll
+C:\Users\USER\Desktop\Hackathon\BackEnd\DAL\obj\Debug\net8.0\DAL.sourcelink.json

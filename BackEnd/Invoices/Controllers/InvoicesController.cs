@@ -20,8 +20,16 @@ namespace Invoices.Controllers
         [HttpPost]
         public async Task<IActionResult> Create(InvoiceCreateDto dto)
         {
-            var result = await _invoiceService.CreateInvoiceAsync(dto);
-            return Ok(result);
+            try
+            {
+                var result = await _invoiceService.CreateInvoiceAsync(dto);
+                return Ok(result);
+            }
+            catch (Exception ex)
+            {
+                // Returns the custom message "There is no user by this name..."
+                return BadRequest(new { message = ex.Message });
+            }
         }
 
         [HttpGet]
@@ -55,5 +63,16 @@ namespace Invoices.Controllers
         }
 
 
+        [HttpGet("contact/{contactId}/filtered")]
+        public async Task<IActionResult> GetFilteredInvoices(int contactId,
+    [FromQuery] int direction,
+    [FromQuery] bool isPaid)
+        {
+            var result = await _invoiceService.GetFilteredInvoicesByContactAsync(contactId, direction, isPaid);
+            return Ok(result);
+        }
+
+
     }
+
 }

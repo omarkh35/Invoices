@@ -27,6 +27,12 @@ public class ContactRepository : IContactRepository
             .FirstOrDefaultAsync(c => c.ContactId == id);
     }
 
+    public async Task<Contact?> GetByNameAsync(string name)
+    {
+        return await _context.Contacts
+            .FirstOrDefaultAsync(c => c.FullName.ToLower() == name.ToLower());
+    }
+
     public async Task AddAsync(Contact contact) => await _context.Contacts.AddAsync(contact);
 
     public void Update(Contact contact) => _context.Contacts.Update(contact);

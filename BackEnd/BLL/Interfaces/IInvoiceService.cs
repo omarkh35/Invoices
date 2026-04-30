@@ -11,6 +11,7 @@ namespace BLL.Interfaces
         // Retrieval Logic
         Task<IEnumerable<InvoiceResponseDto>> GetAllInvoicesAsync(int? direction, string? status);
         Task<InvoiceResponseDto?> GetInvoiceDetailsAsync(int id);
+        Task<FilteredInvoicesResponseDto> GetFilteredInvoicesByContactAsync(int contactId, int direction, bool isPaid);
 
         // Specialized Logic for your requirements
         Task<IEnumerable<InvoiceResponseDto>> GetInvoicesByContactAsync(int contactId);

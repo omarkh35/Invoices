@@ -272,3 +272,4 @@ C:\Users\USER\Desktop\Hackathon\BackEnd\Invoices\obj\Debug\net8.0\staticwebasset
 C:\Users\USER\Desktop\Hackathon\BackEnd\Invoices\obj\Debug\net8.0\Invoices.csproj.Up2Date
 C:\Users\USER\Desktop\Hackathon\BackEnd\Invoices\obj\Debug\net8.0\Invoices.genruntimeconfig.cache
 C:\Users\USER\Desktop\Hackathon\BackEnd\Invoices\obj\Debug\net8.0\ref\Invoices.dll
+C:\Users\USER\Desktop\Hackathon\BackEnd\Invoices\obj\Debug\net8.0\Invoices.sourcelink.json

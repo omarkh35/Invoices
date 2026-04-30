@@ -58,7 +58,7 @@ public class ContactService : IContactService
         return new ContactDto { ContactId = contact.ContactId, FullName = contact.FullName , PhoneNumber = contact.PhoneNumber };
     }
 
-    public async Task UpdateContactAsync(ContactDto dto)
+    public async Task UpdateContactAsync(UpdateContactDto dto)
     {
         var contact = await _contactRepo.GetByIdAsync(dto.ContactId);
         if (contact != null)

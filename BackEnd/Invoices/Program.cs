@@ -13,7 +13,7 @@ var myAllowSpecificOrigins = "_myAllowSpecificOrigins";
 // 2. Add CORS services
 builder.Services.AddCors(options =>
 {
-    options.AddPolicy(name: myAllowSpecificOrigins,
+    options.AddPolicy("AllowNgrok",
         policy =>
         {
             policy.AllowAnyOrigin()   // In a hackathon, 'AllowAnyOrigin' is fastest
@@ -42,9 +42,6 @@ builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
 
-app.UseCors(myAllowSpecificOrigins);
-
-
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
@@ -53,7 +50,8 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-
+//app.UseCors(myAllowSpecificOrigins);
+app.UseCors("AllowNgrok");
 app.UseAuthorization();
 app.MapControllers();
 
